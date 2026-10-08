@@ -1,0 +1,23 @@
+# Dependências e artefatos locais
+node_modules/
+vendor/
+.env
+.env.*
+!.env.example
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs, temporários e arquivos de build
+*.log
+tmp/
+temp/
+dist/
+build/
+coverage/

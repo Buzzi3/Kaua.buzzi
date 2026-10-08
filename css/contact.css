@@ -1,0 +1,5 @@
+.contact-links>div{display:flex;align-items:center;gap:12px;padding:11px;border:1px solid var(--line);border-radius:9px;background:#ffffff03}
+.contact-links>div>span:first-child{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:var(--accent);background:#b8a3ff15;font-size:16px}
+.contact-links>div>span:nth-child(2){display:flex;flex:1;flex-direction:column;gap:3px}
+.contact-links>div small{color:#979fb4;font:8px var(--mono);letter-spacing:.1em}
+.contact-links>div strong{font-size:10px}
